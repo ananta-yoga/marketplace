@@ -1,0 +1,24 @@
+{
+  "name": "ananta-campaign-manager",
+  "version": "0.1.0",
+  "description": "End-to-end marketing campaign manager — plan campaigns, create Canva assets, publish to Meta (Facebook/Instagram/WhatsApp), track KPIs, and generate reports. Ships with Ananta Sound Experience defaults, fully customizable for any brand.",
+  "author": {
+    "name": "Ananta Sound Experience",
+    "email": "yordivad@gmail.com"
+  },
+  "homepage": "https://github.com/ananta-yoga/marketplace",
+  "repository": "https://github.com/ananta-yoga/marketplace",
+  "license": "MIT",
+  "keywords": [
+    "marketing",
+    "campaigns",
+    "canva",
+    "meta-ads",
+    "facebook",
+    "instagram",
+    "whatsapp",
+    "kpi",
+    "yoga",
+    "wellness"
+  ]
+}

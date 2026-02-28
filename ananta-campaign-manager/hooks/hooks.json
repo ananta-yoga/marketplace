@@ -1,0 +1,14 @@
+{
+  "SessionStart": [
+    {
+      "matcher": "",
+      "hooks": [
+        {
+          "type": "command",
+          "command": "echo '## Ananta Campaign Manager Active\n\nAvailable commands:\n- /campaign-new — Start a new campaign\n- /campaign-list — See all campaigns\n- /campaign-assets — Create Canva visuals\n- /campaign-publish — Publish to Meta\n- /campaign-status — Check KPIs\n- /campaign-report — Generate reports\n\nCampaign data is stored in data/campaigns/. Use the campaign-strategy skill for planning guidance.'",
+          "timeout": 5
+        }
+      ]
+    }
+  ]
+}

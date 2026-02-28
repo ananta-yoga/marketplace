@@ -1,0 +1,55 @@
+{
+  "id": "",
+  "title": "",
+  "slug": "",
+  "type": "",
+  "status": "planning",
+  "audience": {
+    "description": "",
+    "segment": "",
+    "demographics": {
+      "age_range": "25-45",
+      "gender": "all",
+      "location": ""
+    },
+    "interests": [],
+    "custom_audiences": [],
+    "lookalike_sources": []
+  },
+  "brand_voice": "",
+  "goal": "",
+  "message": "",
+  "cta": "",
+  "kpis": {
+    "primary": {
+      "metric": "",
+      "target": 0
+    },
+    "secondary": []
+  },
+  "budget": {
+    "total": 0,
+    "currency": "USD",
+    "daily": 0
+  },
+  "schedule": {
+    "start_date": "",
+    "end_date": "",
+    "phases": []
+  },
+  "channels": [],
+  "assets": {
+    "seed_images": [],
+    "canva_designs": [],
+    "exported_files": []
+  },
+  "meta": {
+    "campaign_id": null,
+    "ad_set_ids": [],
+    "ad_ids": [],
+    "pixel_id": null
+  },
+  "reports": [],
+  "created_at": "",
+  "updated_at": ""
+}

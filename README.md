@@ -1,6 +1,6 @@
 # Ananta Yoga — Claude Code Plugin Marketplace
 
-Plugin marketplace for **Ananta Yoga & Meditation** — manage your website, content, and deployments through natural language commands in Claude Code.
+Plugin marketplace for **Ananta Yoga & Meditation** — manage your website, marketing campaigns, and content through natural language commands in Claude Code.
 
 ## Installation
 
@@ -10,7 +10,7 @@ Add this marketplace in Claude Code:
 /install-plugin ananta-yoga/marketplace
 ```
 
-Then install the **ananta-cms** plugin from the marketplace.
+Then install the plugins you need from the marketplace.
 
 ## Available Plugins
 
@@ -34,15 +34,33 @@ AI-powered content management system for the Ananta Yoga & Meditation website.
 | `/create-retreat` | Create retreat detail pages |
 | `/create-blog` | Write blog posts in Ananta voice |
 
-**2 skills:**
+**2 skills:** web-management, web-content
 
-- **web-management** — Deployment workflow and site section editing
-- **web-content** — Event, retreat, and blog post creation with brand voice
+---
+
+### ananta-campaign-manager
+
+End-to-end marketing campaign manager — plan campaigns, create Canva assets, publish to Meta (Facebook/Instagram/WhatsApp), track KPIs, and generate reports.
+
+**6 slash commands:**
+
+| Command | Description |
+|---------|-------------|
+| `/campaign-new [title]` | Start a new campaign with guided setup wizard |
+| `/campaign-list` | View all campaigns and their status |
+| `/campaign-assets [slug]` | Create and manage Canva visuals for a campaign |
+| `/campaign-publish [slug]` | Publish campaign to Meta platforms |
+| `/campaign-status [slug]` | Check current KPIs and performance |
+| `/campaign-report [slug]` | Generate weekly or final performance report |
+
+**4 skills:** campaign-strategy, creative-director, meta-ads-manager, kpi-analytics
+
+**3 agents:** creative-producer, campaign-analyst, meta-publisher
 
 ## Requirements
 
-- Access to the [ananta-yoga/ananta-web](https://github.com/ananta-yoga/ananta-web) repository
-- Node.js (for build verification)
+- **ananta-cms**: Access to [ananta-yoga/ananta-web](https://github.com/ananta-yoga/ananta-web), Node.js
+- **ananta-campaign-manager**: Meta Business API credentials, Canva MCP connector
 
 ## Live Site
 

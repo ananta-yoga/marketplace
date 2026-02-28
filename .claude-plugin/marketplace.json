@@ -8,6 +8,11 @@
       "name": "ananta-cms",
       "source": "./ananta-cms",
       "description": "AI CMS for Ananta Yoga & Meditation website — manage content, deploy, and publish with natural language commands"
+    },
+    {
+      "name": "ananta-campaign-manager",
+      "source": "./ananta-campaign-manager",
+      "description": "End-to-end marketing campaign manager — plan campaigns, create Canva assets, publish to Meta (Facebook/Instagram/WhatsApp), track KPIs, and generate reports"
     }
   ]
 }
