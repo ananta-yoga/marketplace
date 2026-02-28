@@ -1,0 +1,10 @@
+{
+  "name": "ananta-cms",
+  "version": "1.0.0",
+  "description": "AI CMS for Ananta Yoga & Meditation website — manage content, deploy, and publish with natural language commands",
+  "author": {
+    "name": "Ananta Yoga & Meditation"
+  },
+  "repository": "https://github.com/ananta-yoga/marketplace",
+  "keywords": ["cms", "yoga", "website", "content-management", "bilingual"]
+}

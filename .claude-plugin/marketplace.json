@@ -1,0 +1,13 @@
+{
+  "name": "marketplace",
+  "owner": {
+    "name": "Ananta Yoga & Meditation"
+  },
+  "plugins": [
+    {
+      "name": "ananta-cms",
+      "source": "./ananta-cms",
+      "description": "AI CMS for Ananta Yoga & Meditation website — manage content, deploy, and publish with natural language commands"
+    }
+  ]
+}
